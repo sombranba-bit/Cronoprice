@@ -11,7 +11,7 @@
   "caja_mm": 41.0,
   "calibre": "AP 4302",
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:32+01:00",
+  "checked": "2026-11-29T07:34:52+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -61,7 +61,7 @@
   "caja_mm": 42.0,
   "calibre": "AP 4404",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:03+01:00",
+  "checked": "2026-11-29T07:35:20+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -110,7 +110,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:32+01:00",
+  "checked": "2026-11-29T07:34:54+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -134,7 +134,7 @@
   "prices": {
    "boutiquedosrelogios": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 4350.0,
     "stock": false
@@ -161,7 +161,7 @@
   "caja_mm": 44,
   "calibre": "Breitling 17",
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:57+01:00",
+  "checked": "2026-11-29T07:35:20+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -243,7 +243,7 @@
   "caja_mm": 42,
   "calibre": "Breitling 01",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:03+01:00",
+  "checked": "2026-11-29T07:35:27+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -297,6 +297,11 @@
     "d": "2026-11-28",
     "p": 9250.0,
     "s": "maier"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9250.0,
+    "s": "maier"
    }
   ],
   "id": "breitling-ab0118221b1p1",
@@ -308,7 +313,7 @@
   "prices": {
    "maier": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9250.0
    },
@@ -540,7 +545,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:06+01:00",
+  "checked": "2026-11-29T07:34:24+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -613,6 +618,11 @@
     "d": "2026-11-28",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0137211b1p1",
@@ -623,7 +633,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9500.0
    }
@@ -648,7 +658,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:07+01:00",
+  "checked": "2026-11-29T07:34:27+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -721,6 +731,11 @@
     "d": "2026-11-28",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0137241l1p1",
@@ -731,7 +746,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9500.0
    }
@@ -757,7 +772,7 @@
   "caja_mm": 43.0,
   "calibre": "Breitling B01",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:13+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -851,6 +866,16 @@
     "d": "2026-11-28",
     "p": 9850.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9850.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 6243.7,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab0138241c1a1",
@@ -864,13 +889,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9850.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-27",
+    "d": "2026-11-29",
     "gh": true,
     "p": 6243.7
    },
@@ -904,7 +929,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:58:49+01:00",
+  "checked": "2026-11-29T07:34:05+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -977,6 +1002,11 @@
     "d": "2026-11-28",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0138241c1p1",
@@ -987,7 +1017,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9500.0
    }
@@ -1012,7 +1042,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:01+01:00",
+  "checked": "2026-11-29T07:34:20+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1085,6 +1115,11 @@
     "d": "2026-11-28",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0138241k1p1",
@@ -1096,13 +1131,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9500.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 5924.37,
     "stock": false
@@ -1129,7 +1164,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:58:58+01:00",
+  "checked": "2026-11-29T07:34:16+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -1152,7 +1187,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9500.0,
     "stock": false
@@ -1178,7 +1213,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:04+01:00",
+  "checked": "2026-11-29T07:34:22+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1251,6 +1286,11 @@
     "d": "2026-11-28",
     "p": 6168.07,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 6168.07,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab0139211b1p1",
@@ -1261,7 +1301,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 6168.07
    }
@@ -1287,7 +1327,7 @@
   "caja_mm": 42.0,
   "calibre": "Breitling B20",
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:13+01:00",
+  "checked": "2026-11-29T07:34:32+01:00",
   "correa": "Caucho",
   "cristal": "Zafiro",
   "deals": [],
@@ -1344,6 +1384,11 @@
     "d": "2026-11-28",
     "p": 4059.0,
     "s": "wristler"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 4059.0,
+    "s": "wristler"
    }
   ],
   "id": "breitling-ab2010121b1a1",
@@ -1361,7 +1406,7 @@
    },
    "wristler": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 4059.0
    }
@@ -1388,7 +1433,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:15+01:00",
+  "checked": "2026-11-29T07:34:35+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1461,6 +1506,11 @@
     "d": "2026-11-28",
     "p": 4369.75,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 4369.75,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3110241b1a1",
@@ -1471,7 +1521,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 4369.75
    }
@@ -1497,7 +1547,7 @@
   },
   "caja_mm": 42,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:17+01:00",
+  "checked": "2026-11-29T07:34:38+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1565,6 +1615,11 @@
     "d": "2026-11-28",
     "p": 4302.52,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 4302.52,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3111161c1a1",
@@ -1575,7 +1630,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 4302.52
    }
@@ -1601,7 +1656,7 @@
   },
   "caja_mm": 44,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:21+01:00",
+  "checked": "2026-11-29T07:34:42+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -1729,6 +1784,16 @@
     "d": "2026-11-28",
     "p": 4571.43,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 6400.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 4571.43,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3112361l1s1",
@@ -1740,13 +1805,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 6400.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 4571.43
    }
@@ -1772,7 +1837,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:23+01:00",
+  "checked": "2026-11-29T07:34:45+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -1835,6 +1900,11 @@
     "d": "2026-11-28",
     "p": 3705.88,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 3705.88,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3113171l1a1",
@@ -1845,7 +1915,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 3705.88
    }
@@ -2273,7 +2343,7 @@
   },
   "caja_mm": 33,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:13+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -2320,7 +2390,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:13+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -2369,7 +2439,7 @@
   },
   "caja_mm": 37,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:14+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -2426,7 +2496,7 @@
   },
   "caja_mm": 39.8,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:14+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -2485,7 +2555,7 @@
   "caja_mm": 35.1,
   "calibre": "Cartier 1847 MC",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:14+01:00",
+  "checked": "2026-11-29T07:35:47+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -2541,7 +2611,7 @@
   },
   "caja_mm": 33.7,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:15+01:00",
+  "checked": "2026-11-29T07:35:57+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -2599,7 +2669,7 @@
   },
   "caja_mm": 25.7,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:30+01:00",
+  "checked": "2026-11-29T07:35:57+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4791,7 +4861,7 @@
   },
   "caja_mm": 55,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:58:48+01:00",
+  "checked": "2026-11-29T07:34:03+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -5007,7 +5077,7 @@
   },
   "caja_mm": 47,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:58:48+01:00",
+  "checked": "2026-11-29T07:34:03+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6004,7 +6074,7 @@
   "caja_mm": 41.0,
   "calibre": "Grand Seiko 9R65",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:43+01:00",
+  "checked": "2026-11-29T07:36:02+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -6056,11 +6126,22 @@
     "d": "2026-11-28",
     "p": 7000.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 7000.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 4806.72,
+    "s": "montredo"
    }
   ],
   "id": "grand-seiko-sbga211",
   "images": {
-   "lepage": "https://www.lepage.fr/19631-home_default/montre-grand-seiko-heritage-spring-drive-cadran-blanc-bracelet-titane-41-mm.jpg"
+   "lepage": "https://www.lepage.fr/19631-home_default/montre-grand-seiko-heritage-spring-drive-cadran-blanc-bracelet-titane-41-mm.jpg",
+   "montredo": "https://www.montredo.com/cdn/shop/files/grand-seiko-heritage-grand-seiko-automatic-silver-41mm-22337-NP-1.webp?v=1795515641&width=1920"
   },
   "material": "Titanio",
   "movimiento": "spring_drive",
@@ -6068,9 +6149,15 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 7000.0
+   },
+   "montredo": {
+    "auto": true,
+    "d": "2026-11-29",
+    "gh": true,
+    "p": 4806.72
    },
    "relojdelujo": {
     "d": "2026-11-20",
@@ -6373,7 +6460,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:59+01:00",
+  "checked": "2026-11-29T07:36:04+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -6426,6 +6513,11 @@
     "d": "2026-11-28",
     "p": 10000.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 10000.0,
+    "s": "lepage"
    }
   ],
   "id": "grand-seiko-slgh005",
@@ -6443,7 +6535,7 @@
    },
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 10000.0
    },
@@ -6482,7 +6574,7 @@
   "caja_mm": 32.3,
   "calibre": "ETA F05.111",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:01:07+01:00",
+  "checked": "2026-11-29T07:36:09+01:00",
   "correa": "",
   "cristal": "Mineral",
   "deals": [],
@@ -6536,11 +6628,22 @@
     "d": "2026-11-28",
     "p": 995.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 995.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 705.88,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h24411732",
   "images": {
-   "lepage": "https://www.lepage.fr/67207-home_default/montre-hamilton-ventura-cadran-noir-bracelet-cuir-de-vachette-facon-lezard-noir.jpg"
+   "lepage": "https://www.lepage.fr/67207-home_default/montre-hamilton-ventura-cadran-noir-bracelet-cuir-de-vachette-facon-lezard-noir.jpg",
+   "montredo": "https://www.montredo.com/cdn/shop/files/hamilton-ventura-triangular-shaped-black-h24411732-4147-1.webp?v=1770904178&width=1920"
   },
   "material": "Acero inoxidable",
   "movimiento": "cuarzo",
@@ -6548,9 +6651,15 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 995.0
+   },
+   "montredo": {
+    "auto": true,
+    "d": "2026-11-29",
+    "gh": true,
+    "p": 705.88
    },
    "relojdelujo": {
     "d": "2026-11-20",
@@ -6918,7 +7027,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-10 ND",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:01:18+01:00",
+  "checked": "2026-11-29T07:36:13+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -7002,6 +7111,16 @@
     "d": "2026-11-28",
     "p": 1225.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 1225.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 806.72,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h32675140",
@@ -7015,13 +7134,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 1225.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-27",
+    "d": "2026-11-29",
     "gh": true,
     "p": 806.72
    },
@@ -7217,7 +7336,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-31",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:01:32+01:00",
+  "checked": "2026-11-29T07:36:16+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -7274,7 +7393,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 2445.0,
     "stock": false
@@ -7316,7 +7435,7 @@
   "caja_mm": 42.0,
   "calibre": "Hamilton H-40",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:01:46+01:00",
+  "checked": "2026-11-29T07:36:18+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -7400,6 +7519,11 @@
     "d": "2026-11-28",
     "p": 806.72,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 1145.0,
+    "s": "lepage"
    }
   ],
   "id": "hamilton-h64615135",
@@ -7413,7 +7537,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 1145.0
    },
@@ -7454,7 +7578,7 @@
   "caja_mm": 38.0,
   "calibre": "Hamilton H-50 ND",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:02:00+01:00",
+  "checked": "2026-11-29T07:36:21+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -7573,6 +7697,16 @@
     "d": "2026-11-28",
     "p": 625.0,
     "s": "relojdelujo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 625.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 625.0,
+    "s": "relojdelujo"
    }
   ],
   "id": "hamilton-h69439931",
@@ -7587,7 +7721,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 625.0
    },
@@ -7599,7 +7733,7 @@
    },
    "relojdelujo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 625.0
    }
@@ -7628,7 +7762,7 @@
   "caja_mm": 38.0,
   "calibre": "Hamilton H-10 ND",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:02:12+01:00",
+  "checked": "2026-11-29T07:36:24+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -7747,6 +7881,16 @@
     "d": "2026-11-28",
     "p": 995.0,
     "s": "relojdelujo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 995.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 995.0,
+    "s": "relojdelujo"
    }
   ],
   "id": "hamilton-h70405730",
@@ -7761,7 +7905,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 995.0
    },
@@ -7773,7 +7917,7 @@
    },
    "relojdelujo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 995.0
    }
@@ -7802,7 +7946,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-10",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:02:26+01:00",
+  "checked": "2026-11-29T07:36:24+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8133,7 +8277,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 32111",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:02:38+01:00",
+  "checked": "2026-11-29T07:36:26+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8212,6 +8356,11 @@
     "d": "2026-11-28",
     "p": 5700.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 5700.0,
+    "s": "lepage"
    }
   ],
   "id": "iwc-iw328203",
@@ -8225,7 +8374,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 5700.0
    },
@@ -8266,7 +8415,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 32111",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:02:49+01:00",
+  "checked": "2026-11-29T07:36:28+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8320,6 +8469,11 @@
     "d": "2026-11-28",
     "p": 5700.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 5700.0,
+    "s": "lepage"
    }
   ],
   "id": "iwc-iw328207",
@@ -8333,7 +8487,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 5700.0
    },
@@ -8375,7 +8529,7 @@
   "caja_mm": 42.0,
   "calibre": "IWC 30120",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:02+01:00",
+  "checked": "2026-11-29T07:36:28+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8426,7 +8580,7 @@
   "caja_mm": 43.0,
   "calibre": "IWC 82100",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:14+01:00",
+  "checked": "2026-11-29T07:36:30+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8510,6 +8664,11 @@
     "d": "2026-11-28",
     "p": 9600.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 9600.0,
+    "s": "lepage"
    }
   ],
   "id": "iwc-iw329301",
@@ -8523,7 +8682,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 9600.0
    },
@@ -8564,7 +8723,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 35111",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:34+01:00",
+  "checked": "2026-11-29T07:36:30+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8614,7 +8773,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 35111",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:48+01:00",
+  "checked": "2026-11-29T07:36:30+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8656,15 +8815,15 @@
   "brand": "IWC",
   "buscado": {
    "idealo": "2026-11-28",
-   "lepage": "2026-11-21",
+   "lepage": "2026-11-29",
    "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 41.0,
   "calibre": "IWC 69355",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:50+01:00",
+  "checked": "2026-11-29T07:36:43+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8750,16 +8909,16 @@
  {
   "brand": "IWC",
   "buscado": {
-   "idealo": "2026-11-21",
-   "lepage": "2026-11-21",
-   "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
+   "montredo": "2026-11-29",
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 41.1,
   "calibre": "IWC 69380",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:50+01:00",
+  "checked": "2026-11-29T07:36:58+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8800,16 +8959,16 @@
  {
   "brand": "Jaeger-LeCoultre",
   "buscado": {
-   "idealo": "2026-11-21",
-   "lepage": "2026-11-21",
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
    "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 39.0,
   "calibre": "JLC 925AA",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:50+01:00",
+  "checked": "2026-11-29T07:37:11+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -8890,15 +9049,15 @@
  {
   "brand": "Jaeger-LeCoultre",
   "buscado": {
-   "idealo": "2026-11-21",
-   "lepage": "2026-11-21",
-   "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
+   "montredo": "2026-11-29",
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 45.6,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:50+01:00",
+  "checked": "2026-11-29T07:37:27+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -8939,16 +9098,16 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-21",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-21",
    "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Longines L688.2",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:53+01:00",
+  "checked": "2026-11-29T07:37:39+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -9037,6 +9196,11 @@
     "d": "2026-11-28",
     "p": 3500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 3500.0,
+    "s": "lepage"
    }
   ],
   "id": "longines-l2-759-4-78-6",
@@ -9050,7 +9214,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 3500.0
    },
@@ -9082,16 +9246,16 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-21",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-21",
    "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Longines L899.2",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:54+01:00",
+  "checked": "2026-11-29T07:37:51+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -9180,6 +9344,11 @@
     "d": "2026-11-28",
     "p": 2950.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 2950.0,
+    "s": "lepage"
    }
   ],
   "id": "longines-l2-919-4-92-6",
@@ -9193,7 +9362,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 2950.0
    },
@@ -9225,15 +9394,15 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-21",
-   "lepage": "2026-11-21",
-   "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
+   "montredo": "2026-11-29",
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:03:59+01:00",
+  "checked": "2026-11-29T07:38:12+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -9257,7 +9426,7 @@
   "prices": {
    "perodri.es": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 1200.0,
     "stock": false
@@ -9287,16 +9456,16 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-21",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-21",
    "montredo": "2026-11-21",
-   "planetarelojes": "2026-11-21",
-   "zapatajoyeros": "2026-11-21"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Longines L888.5",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:00+01:00",
+  "checked": "2026-11-29T07:38:24+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -9385,6 +9554,11 @@
     "d": "2026-11-28",
     "p": 2750.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 2750.0,
+    "s": "lepage"
    }
   ],
   "id": "longines-l3-774-4-90-2",
@@ -9398,7 +9572,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 2750.0
    },
@@ -9430,16 +9604,16 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-22",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-22",
    "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 41.0,
   "calibre": "Longines L888.2",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:02+01:00",
+  "checked": "2026-11-29T07:38:37+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -9518,6 +9692,11 @@
     "d": "2026-11-28",
     "p": 1950.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 1950.0,
+    "s": "lepage"
    }
   ],
   "id": "longines-l3-781-4-56-9",
@@ -9531,7 +9710,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 1950.0
    },
@@ -9563,16 +9742,16 @@
  {
   "brand": "Longines",
   "buscado": {
-   "idealo": "2026-11-22",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-22",
    "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Longines L888.4",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:04+01:00",
+  "checked": "2026-11-29T07:38:52+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -9651,6 +9830,11 @@
     "d": "2026-11-28",
     "p": 2550.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 2550.0,
+    "s": "lepage"
    }
   ],
   "id": "longines-l3-811-4-93-6",
@@ -9664,7 +9848,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 2550.0
    },
@@ -10108,7 +10292,7 @@
   "caja_mm": 36,
   "calibre": "Omega 8800",
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:25+01:00",
+  "checked": "2026-11-29T07:34:48+01:00",
   "correa": "Acero y oro (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -10162,6 +10346,11 @@
     "d": "2026-11-28",
     "p": 7950.0,
     "s": "wristler"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 7950.0,
+    "s": "wristler"
    }
   ],
   "id": "omega-131.20.36.20.02.001",
@@ -10173,7 +10362,7 @@
   "prices": {
    "wristler": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 7950.0
    }
@@ -10200,7 +10389,7 @@
   },
   "caja_mm": 39,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:03+01:00",
+  "checked": "2026-11-29T07:35:27+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -10293,7 +10482,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:03+01:00",
+  "checked": "2026-11-29T07:35:27+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -10411,16 +10600,16 @@
  {
   "brand": "Omega",
   "buscado": {
-   "idealo": "2026-11-22",
-   "lepage": "2026-11-22",
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
    "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Omega 8800",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:04+01:00",
+  "checked": "2026-11-29T07:39:05+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -10588,16 +10777,16 @@
  {
   "brand": "Omega",
   "buscado": {
-   "idealo": "2026-11-22",
-   "lepage": "2026-11-22",
-   "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
+   "montredo": "2026-11-29",
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 43.5,
   "calibre": "Omega 8900",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:04+01:00",
+  "checked": "2026-11-29T07:39:20+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -10632,6 +10821,7 @@
   "tier": "Gama alta",
   "tipo": "Vestir",
   "urls": {
+   "montredo": "https://www.montredo.com/products/omega-seamaster-automatic-black-44-70073?_pos=1&_sid=544289e0d&_ss=r",
    "relojdelujo": "https://relojdelujo.com/precios"
   }
  },
@@ -10697,16 +10887,16 @@
  {
   "brand": "Omega",
   "buscado": {
-   "idealo": "2026-11-22",
+   "idealo": "2026-11-29",
    "lepage": "2026-11-22",
    "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 42.0,
   "calibre": "Omega 3861",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:06+01:00",
+  "checked": "2026-11-29T07:39:33+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -10780,6 +10970,11 @@
     "d": "2026-11-28",
     "p": 8800.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 8800.0,
+    "s": "lepage"
    }
   ],
   "id": "omega-310-30-42-50-01-002",
@@ -10793,7 +10988,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 8800.0
    },
@@ -10832,16 +11027,16 @@
  {
   "brand": "Omega",
   "buscado": {
-   "idealo": "2026-11-22",
-   "lepage": "2026-11-22",
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
    "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 44.25,
   "calibre": "Omega 9900",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:06+01:00",
+  "checked": "2026-11-29T07:39:47+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -10917,16 +11112,16 @@
  {
   "brand": "Omega",
   "buscado": {
-   "idealo": "2026-11-22",
-   "lepage": "2026-11-22",
-   "montredo": "2026-11-22",
-   "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "idealo": "2026-11-29",
+   "lepage": "2026-11-29",
+   "montredo": "2026-11-29",
+   "planetarelojes": "2026-11-29",
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 39.5,
   "calibre": "Omega 2500",
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:06+01:00",
+  "checked": "2026-11-29T07:40:02+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -11153,14 +11348,14 @@
   "brand": "Oris",
   "buscado": {
    "idealo": "2026-11-22",
-   "lepage": "2026-11-22",
+   "lepage": "2026-11-29",
    "montredo": "2026-11-22",
    "planetarelojes": "2026-11-22",
-   "zapatajoyeros": "2026-11-22"
+   "zapatajoyeros": "2026-11-29"
   },
   "caja_mm": 41.5,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:04:10+01:00",
+  "checked": "2026-11-29T07:40:11+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -11233,6 +11428,11 @@
     "d": "2026-11-28",
     "p": 2403.49,
     "s": "idealo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 2403.49,
+    "s": "idealo"
    }
   ],
   "id": "oris-01-400-7769-4135",
@@ -11245,7 +11445,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 2403.49
    },
@@ -11297,7 +11497,7 @@
   },
   "caja_mm": 41.5,
   "categoria": "clasico",
-  "checked": "2026-11-28T19:08:07+01:00",
+  "checked": "2026-11-29T07:40:14+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -11350,6 +11550,11 @@
     "d": "2026-11-28",
     "p": 1698.0,
     "s": "wristler.eu"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 1698.0,
+    "s": "wristler.eu"
    }
   ],
   "id": "oris-01-733-7766-4135",
@@ -11368,7 +11573,7 @@
    },
    "wristler.eu": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 1698.0
    }
@@ -11395,7 +11600,7 @@
   },
   "caja_mm": 38.0,
   "categoria": "clasico",
-  "checked": "2026-11-28T19:08:11+01:00",
+  "checked": "2026-11-29T07:40:16+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -11495,7 +11700,7 @@
   },
   "caja_mm": 40.0,
   "categoria": "clasico",
-  "checked": "2026-11-28T19:08:13+01:00",
+  "checked": "2026-11-29T07:40:18+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -11550,7 +11755,7 @@
   },
   "caja_mm": 41.5,
   "categoria": "clasico",
-  "checked": "2026-11-28T19:08:13+01:00",
+  "checked": "2026-11-29T07:40:18+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -16556,7 +16761,7 @@
   },
   "caja_mm": 39.5,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:58:56+01:00",
+  "checked": "2026-11-29T07:34:14+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -16694,6 +16899,16 @@
     "d": "2026-11-28",
     "p": 445.38,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 496.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 445.38,
+    "s": "montredo"
    }
   ],
   "id": "seiko-srpl71j1",
@@ -16718,19 +16933,19 @@
    },
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 496.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 445.38
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 650.0,
     "stock": false
@@ -18950,7 +19165,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:29+01:00",
+  "checked": "2026-11-29T07:34:52+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -19013,6 +19228,11 @@
     "d": "2026-11-28",
     "p": 386.55,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 386.55,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t120.217.11.061.00",
@@ -19023,7 +19243,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 386.55
    }
@@ -19048,7 +19268,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-11-28T10:59:26+01:00",
+  "checked": "2026-11-29T07:34:50+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -19097,7 +19317,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:03+01:00",
+  "checked": "2026-11-29T07:35:29+01:00",
   "correa": "Caucho",
   "deals": [],
   "descartadas": [],
@@ -19155,6 +19375,11 @@
     "d": "2026-11-27",
     "p": 403.36,
     "s": "montredo"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 403.36,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t120.217.37.041.00",
@@ -19165,7 +19390,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-11-27",
+    "d": "2026-11-29",
     "gh": true,
     "p": 403.36
    }
@@ -20377,7 +20602,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:08+01:00",
+  "checked": "2026-11-29T07:35:36+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -20495,6 +20720,16 @@
     "d": "2026-11-28",
     "p": 775.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 775.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 588.24,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t1374071104100",
@@ -20507,19 +20742,19 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 775.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-27",
+    "d": "2026-11-29",
     "gh": true,
     "p": 588.24
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 697.5,
     "stock": false
@@ -20547,7 +20782,7 @@
   },
   "caja_mm": 35,
   "categoria": "clasico",
-  "checked": "2026-11-28T11:00:11+01:00",
+  "checked": "2026-11-29T07:35:42+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -20665,6 +20900,16 @@
     "d": "2026-11-28",
     "p": 925.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 925.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-11-29",
+    "p": 630.25,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t139.407.11.091.00",
@@ -20677,19 +20922,19 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 925.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-11-27",
+    "d": "2026-11-29",
     "gh": true,
     "p": 630.25
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-11-28",
+    "d": "2026-11-29",
     "gh": true,
     "p": 832.5,
     "stock": false

@@ -3030,18 +3030,34 @@
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
-  "fuentes": [],
-  "history": [],
+  "fuentes": [
+   "https://www.joyeriapato.com/en/casio/casio-edifice-watch-efr-303d-1avuef.html"
+  ],
+  "history": [
+   {
+    "d": "2026-11-30",
+    "p": 179.1,
+    "s": "joyeriapato"
+   }
+  ],
   "id": "casio-efr-303d-1avuef",
   "images": {},
   "name": "Edifice EFR-303D",
-  "prices": {},
+  "prices": {
+   "joyeriapato": {
+    "d": "2026-11-30",
+    "manual": true,
+    "p": 179.1,
+    "src": "https://www.joyeriapato.com/en/casio/casio-edifice-watch-efr-303d-1avuef.html"
+   }
+  },
   "ref": "EFR-303D-1AVUEF",
-  "sin_precio_motivo": "Sin precio en libras, francos ni dólares en tiendas revisadas: solo hay precios en euros.",
   "target": null,
   "tier": "Asequible",
   "tipo": "Cronógrafo",
-  "urls": {}
+  "urls": {
+   "joyeriapato": "https://www.joyeriapato.com/en/casio/casio-edifice-watch-efr-303d-1avuef.html"
+  }
  },
  {
   "brand": "Casio",

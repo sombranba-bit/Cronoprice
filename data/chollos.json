@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": 2104038,
+   "t": "Reloj HAMILTON Khaki Field Expedition H70225940 | Mov. AUTOMÁTICO (H10) | ZAFIRO | Caja 37mm (unisex) | Precio final",
+   "p": 600.0,
+   "shop": "Ashford",
+   "url": "https://www.chollometro.com/share-deal/2104038",
+   "expired": false,
+   "seen": "2026-12-05"
+  },
+  {
    "id": 2104027,
    "t": "Reloj HAMILTON Jazzmaster Performer (2 colores) | Mov. AUTOMÁTICO (H10) | ZAFIRO | Caja 38mm | Precio final",
    "p": 616.0,
@@ -575,5 +584,5 @@
    "seen": "2026-12-02"
   }
  ],
- "updated": "2026-12-05T14:12:26+01:00"
+ "updated": "2026-12-05T22:33:37+01:00"
 }

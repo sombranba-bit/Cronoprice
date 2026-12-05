@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": 2104027,
+   "t": "Reloj HAMILTON Jazzmaster Performer (2 colores) | Mov. AUTOMÁTICO (H10) | ZAFIRO | Caja 38mm | Precio final",
+   "p": 616.0,
+   "shop": "Ashford",
+   "url": "https://www.chollometro.com/share-deal/2104027",
+   "expired": false,
+   "seen": "2026-12-05"
+  },
+  {
    "id": 2102075,
    "t": "Tissot Seastar 1000/40 mm • Automático",
    "p": 596.25,
@@ -566,5 +575,5 @@
    "seen": "2026-12-02"
   }
  ],
- "updated": "2026-12-05T04:52:12+01:00"
+ "updated": "2026-12-05T14:12:26+01:00"
 }

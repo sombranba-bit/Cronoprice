@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": 2104722,
+   "t": "Reloj HAMILTON Jazzmaster Thinline H38525721 | Mov. AUTOMÁTICO (ETA 2892-A2) | ZAFIRO | Caja 40mm | Precio final",
+   "p": 396.0,
+   "shop": "Ashford",
+   "url": "https://www.chollometro.com/share-deal/2104722",
+   "expired": false,
+   "seen": "2026-12-06"
+  },
+  {
    "id": 2104038,
    "t": "Reloj HAMILTON Khaki Field Expedition H70225940 | Mov. AUTOMÁTICO (H10) | ZAFIRO | Caja 37mm (unisex) | Precio final",
    "p": 600.0,
@@ -15,6 +24,15 @@
    "p": 616.0,
    "shop": "Ashford",
    "url": "https://www.chollometro.com/share-deal/2104027",
+   "expired": false,
+   "seen": "2026-12-06"
+  },
+  {
+   "id": 2104023,
+   "t": "Reloj HAMILTON Khaki Navy Frogman H77455331 | Mov. AUTOMÁTICO (H10) | ZAFIRO | Caja 41mm | 30ATM/300m | Precio final",
+   "p": 644.0,
+   "shop": "Ashford",
+   "url": "https://www.chollometro.com/share-deal/2104023",
    "expired": false,
    "seen": "2026-12-06"
   },
@@ -584,5 +602,5 @@
    "seen": "2026-12-02"
   }
  ],
- "updated": "2026-12-06T03:46:13+01:00"
+ "updated": "2026-12-06T12:41:38+01:00"
 }

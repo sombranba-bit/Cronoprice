@@ -1,72 +1,142 @@
 {
- "at": "2026-12-06T21:12:12+01:00",
+ "at": "2026-12-07T03:03:26+01:00",
  "revisados": 70,
  "tiendas": {
-  "lepage": {
-   "ok": 24,
+  "elcorteingles": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 1,
-   "jsonld": 24,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "watchia.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "joyeriacuende": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "wristler": {
+   "ok": 3,
+   "bloqueada": 0,
+   "sin_precio": 4,
+   "dudoso": 0,
+   "jsonld": 3
+  },
+  "montredo": {
+   "ok": 21,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld-titulo": 21
+  },
+  "idealo": {
+   "ok": 17,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 11,
+   "jsonld-titulo": 6
+  },
+  "planetarelojes": {
+   "ok": 23,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 23
+  },
+  "lepage": {
+   "ok": 20,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 2,
+   "jsonld": 20,
    "ejemplos": [
     {
-     "reloj": "omega-131.30.41.21.99.001",
-     "precio": 10700.0,
-     "referencia": 6722.69,
+     "reloj": "breitling-ab3111161c1a1",
+     "precio": 6700.0,
+     "referencia": 4436.97,
+     "metodo": "jsonld"
+    },
+    {
+     "reloj": "breitling-ab3113171l1a1",
+     "precio": 6000.0,
+     "referencia": 3705.88,
      "metodo": "jsonld"
     }
    ]
   },
-  "montredo": {
-   "ok": 15,
-   "bloqueada": 18,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "jsonld-titulo": 15
-  },
-  "planetarelojes": {
-   "ok": 14,
+  "breitling": {
+   "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 14
+   "dudoso": 1,
+   "ejemplos": [
+    {
+     "reloj": "breitling-ab0134101l1a1",
+     "precio": 9600.0,
+     "referencia": 6287.0,
+     "metodo": "jsonld"
+    }
+   ]
   },
-  "relojdelujo": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 7,
-   "dudoso": 0,
-   "texto": 3
-  },
-  "idealo": {
-   "ok": 13,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld-titulo": 9,
-   "jsonld": 4
-  },
-  "tissotwatches.com": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "bucherer.com": {
+  "relojeshermosos": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
    "dudoso": 0
   },
-  "wristler": {
-   "ok": 1,
+  "ebay.com": {
+   "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 3,
+   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 1
+   "pausada": 1
   },
-  "therefstop.co.uk": {
+  "casio.com/uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "notebookcheck.net": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "sidekicks.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tempusshop.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "izoneo.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "goldsmiths.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tactree.co.uk": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
@@ -79,81 +149,85 @@
    "dudoso": 0,
    "jsonld": 1
   },
-  "watchbase": {
+  "watchia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "laguardajoiers": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "grandseiko": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "joyeriapato": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "jurawatches.co.uk": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "triathlonstore.fr": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "distribuidor": {
-   "ok": 6,
-   "bloqueada": 3,
-   "sin_precio": 3,
    "dudoso": 1,
    "ejemplos": [
     {
-     "reloj": "oris-aquis-date-01-733-7730-4135-07-8-24-05peb",
-     "precio": 2300.0,
-     "referencia": 1462.18,
+     "reloj": "casio-gpr-h1000-1er",
+     "precio": 1029.0,
+     "referencia": 569.0,
      "metodo": "jsonld"
     }
-   ],
-   "jsonld": 6
+   ]
   },
-  "oficial": {
-   "ok": 2,
-   "bloqueada": 1,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "jsonld": 2
-  },
-  "quera": {
+  "distribuidor": {
    "ok": 0,
    "bloqueada": 1,
    "sin_precio": 0,
    "dudoso": 0
   },
-  "notebookcheck.net": {
+  "joieriagrau": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "elcronometro": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "relojdelujo": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
+   "dudoso": 2,
+   "ejemplos": [
+    {
+     "reloj": "audemars-piguet-15510st-oo-1320st-06",
+     "precio": 45.0,
+     "referencia": 45000.0,
+     "metodo": "texto"
+    },
+    {
+     "reloj": "audemars-piguet-26238st-oo-a340ca-01",
+     "precio": 50.0,
+     "referencia": 50000.0,
+     "metodo": "texto"
+    }
+   ]
   },
-  "watchclick": {
+  "wristler_2024": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tissot": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "boutiquedosrelogios": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "douxjoaillier": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "maier": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,

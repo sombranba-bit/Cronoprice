@@ -1,116 +1,91 @@
 {
- "at": "2026-12-16T23:25:36+01:00",
+ "at": "2026-12-17T03:48:19+01:00",
  "revisados": 70,
  "tiendas": {
-  "laguardajoiers": {
-   "ok": 0,
+  "planetarelojes": {
+   "ok": 9,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "montredo": {
-   "ok": 32,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld-titulo": 32
-  },
-  "wristler": {
-   "ok": 2,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 2,
+   "dudoso": 1,
+   "jsonld": 9,
    "ejemplos": [
     {
-     "reloj": "rolex-126710blro",
-     "precio": 19.83,
-     "referencia": 21450.0,
-     "metodo": "texto"
-    },
-    {
-     "reloj": "rolex-126711chnr",
-     "precio": 17.25,
-     "referencia": 18190.0,
-     "metodo": "texto"
+     "reloj": "hamilton-h24411732",
+     "precio": 504.0,
+     "referencia": 995.0,
+     "metodo": "jsonld"
     }
-   ],
-   "jsonld": 2
+   ]
   },
   "idealo": {
-   "ok": 14,
-   "bloqueada": 0,
-   "sin_precio": 8,
-   "dudoso": 0,
-   "jsonld": 7,
-   "jsonld-titulo": 7
-  },
-  "planetarelojes": {
-   "ok": 27,
+   "ok": 8,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 27
+   "jsonld": 1,
+   "jsonld-titulo": 7
   },
   "lepage": {
+   "ok": 21,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 4,
+   "jsonld": 21,
+   "ejemplos": [
+    {
+     "reloj": "breitling-ab3110241b1a1",
+     "precio": 6700.0,
+     "referencia": 4285.71,
+     "metodo": "jsonld"
+    },
+    {
+     "reloj": "breitling-ab3111161c1a1",
+     "precio": 6700.0,
+     "referencia": 4285.71,
+     "metodo": "jsonld"
+    },
+    {
+     "reloj": "breitling-ab3112361l1s1",
+     "precio": 6400.0,
+     "referencia": 4092.44,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "montredo": {
    "ok": 24,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "jsonld": 24
+   "sin_precio": 0,
+   "dudoso": 1,
+   "jsonld-titulo": 24,
+   "ejemplos": [
+    {
+     "reloj": "iwc-iw329005",
+     "precio": 2859.66,
+     "referencia": 5800.0,
+     "metodo": "jsonld-titulo"
+    }
+   ]
   },
-  "grandseiko": {
+  "relojeshermosos": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
    "dudoso": 0
   },
-  "joyeriapato": {
+  "ebay.com": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "pausada": 1
   },
-  "jurawatches.co.uk": {
+  "casio.com/uk": {
    "ok": 0,
    "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "distribuidor": {
-   "ok": 4,
-   "bloqueada": 4,
-   "sin_precio": 3,
-   "dudoso": 2,
-   "ejemplos": [
-    {
-     "reloj": "oris-aquis-date-01-733-7730-4135-07-8-24-05peb",
-     "precio": 2300.0,
-     "referencia": 1462.18,
-     "metodo": "jsonld"
-    },
-    {
-     "reloj": "mido-ocean-star-200-m026-430-11-051-00",
-     "precio": 1040.0,
-     "referencia": 680.67,
-     "metodo": "jsonld"
-    }
-   ],
-   "jsonld": 4
-  },
-  "triathlonstore.fr": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "oficial": {
-   "ok": 2,
-   "bloqueada": 1,
-   "sin_precio": 1,
+   "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 2
+   "pausada": 1
   },
   "notebookcheck.net": {
    "ok": 0,
@@ -119,51 +94,159 @@
    "dudoso": 0,
    "pausada": 1
   },
-  "quera": {
+  "sidekicks.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tempusshop.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "izoneo.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "goldsmiths.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tactree.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "watchia.com": {
    "ok": 0,
    "bloqueada": 1,
    "sin_precio": 0,
    "dudoso": 0
   },
-  "watchclick": {
+  "maier.fr": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 1
   },
-  "watchia.com": {
+  "watchia": {
+   "ok": 0,
+   "bloqueada": 1,
+   "sin_precio": 0,
+   "dudoso": 0
+  },
+  "distribuidor": {
+   "ok": 0,
+   "bloqueada": 1,
+   "sin_precio": 0,
+   "dudoso": 0
+  },
+  "joieriagrau": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
    "dudoso": 0
   },
-  "joyeriacuende": {
+  "elcronometro": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "wristler": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 2
+  },
+  "relojdelujo": {
+   "ok": 2,
+   "bloqueada": 0,
+   "sin_precio": 19,
+   "dudoso": 2,
+   "ejemplos": [
+    {
+     "reloj": "audemars-piguet-15510st-oo-1320st-06",
+     "precio": 45.0,
+     "referencia": 45000.0,
+     "metodo": "texto"
+    },
+    {
+     "reloj": "audemars-piguet-26238st-oo-a340ca-01",
+     "precio": 50.0,
+     "referencia": 50000.0,
+     "metodo": "texto"
+    }
+   ],
+   "texto": 2
+  },
+  "wristler_2024": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tissot": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "boutiquedosrelogios": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "douxjoaillier": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "maier": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 1
+  },
+  "bucherer.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "mrporter.com": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "pausada": 1
   },
-  "elcorteingles": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
-  },
-  "breitling": {
+  "mrporter": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
-   "dudoso": 1,
-   "ejemplos": [
-    {
-     "reloj": "breitling-ab0134101l1a1",
-     "precio": 9600.0,
-     "referencia": 6287.0,
-     "metodo": "jsonld"
-    }
-   ]
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "grand-seiko.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   }
  },
  "limpiados": {},

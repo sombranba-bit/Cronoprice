@@ -1,119 +1,187 @@
 {
- "at": "2026-12-20T09:43:12+01:00",
+ "at": "2026-12-20T16:13:09+01:00",
  "revisados": 70,
  "tiendas": {
-  "oris.ch": {
+  "distribuidor": {
+   "ok": 4,
+   "bloqueada": 3,
+   "sin_precio": 4,
+   "dudoso": 2,
+   "ejemplos": [
+    {
+     "reloj": "oris-aquis-date-01-733-7730-4135-07-8-24-05peb",
+     "precio": 2300.0,
+     "referencia": 1462.18,
+     "metodo": "jsonld"
+    },
+    {
+     "reloj": "mido-ocean-star-200-m026-430-11-051-00",
+     "precio": 1040.0,
+     "referencia": 680.67,
+     "metodo": "jsonld"
+    }
+   ],
+   "jsonld": 4
+  },
+  "lepage": {
+   "ok": 20,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld": 20
+  },
+  "triathlonstore.fr": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
-   "dudoso": 0
-  },
-  "relojdelujo": {
-   "ok": 8,
-   "bloqueada": 0,
-   "sin_precio": 20,
-   "dudoso": 4,
-   "ejemplos": [
-    {
-     "reloj": "patek-philippe-5167a-001",
-     "precio": 55.0,
-     "referencia": 24948.0,
-     "metodo": "texto"
-    },
-    {
-     "reloj": "patek-philippe-5226g-001",
-     "precio": 35.0,
-     "referencia": 35000.0,
-     "metodo": "texto"
-    },
-    {
-     "reloj": "patek-philippe-5811-1g-001",
-     "precio": 200.0,
-     "referencia": 72824.0,
-     "metodo": "texto"
-    }
-   ],
-   "texto": 8
-  },
-  "pisa1940.com": {
-   "ok": 0,
-   "bloqueada": 3,
-   "sin_precio": 0,
    "dudoso": 0
   },
   "montredo": {
-   "ok": 0,
-   "bloqueada": 34,
-   "sin_precio": 0,
-   "dudoso": 0
-  },
-  "planetarelojes": {
-   "ok": 15,
+   "ok": 23,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 15
+   "jsonld-titulo": 23
   },
-  "idealo": {
-   "ok": 9,
-   "bloqueada": 0,
+  "oficial": {
+   "ok": 2,
+   "bloqueada": 1,
    "sin_precio": 1,
    "dudoso": 0,
-   "jsonld-titulo": 6,
-   "jsonld": 3
-  },
-  "lepage": {
-   "ok": 21,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 2,
-   "jsonld": 21,
-   "ejemplos": [
-    {
-     "reloj": "omega-131.30.41.21.99.001",
-     "precio": 10700.0,
-     "referencia": 6722.69,
-     "metodo": "jsonld"
-    },
-    {
-     "reloj": "hamilton-h32675540",
-     "precio": 1145.0,
-     "referencia": 760.5,
-     "metodo": "jsonld"
-    }
-   ]
-  },
-  "tagheuer.com": {
-   "ok": 0,
-   "bloqueada": 5,
-   "sin_precio": 0,
-   "dudoso": 0
-  },
-  "tissotwatches.com": {
-   "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0,
-   "jsonld": 3
-  },
-  "bucherer.com": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "therefstop.co.uk": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
+   "jsonld": 2
   },
   "wristler": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 2,
+   "dudoso": 1,
+   "ejemplos": [
+    {
+     "reloj": "rolex-126711chnr",
+     "precio": 17.5,
+     "referencia": 18190.0,
+     "metodo": "texto"
+    }
+   ],
+   "jsonld": 1
+  },
+  "notebookcheck.net": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "quera": {
+   "ok": 0,
+   "bloqueada": 1,
+   "sin_precio": 0,
+   "dudoso": 0
+  },
+  "idealo": {
+   "ok": 24,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 13,
+   "jsonld-titulo": 11
+  },
+  "planetarelojes": {
+   "ok": 26,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 26
+  },
+  "watchia.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "watchclick": {
+   "ok": 1,
+   "bloqueada": 0,
+   "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 1
+  },
+  "joyeriacuende": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "elcorteingles": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0
+  },
+  "breitling": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 1,
+   "ejemplos": [
+    {
+     "reloj": "breitling-ab0134101l1a1",
+     "precio": 9600.0,
+     "referencia": 6287.0,
+     "metodo": "jsonld"
+    }
+   ]
+  },
+  "relojeshermosos": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "ebay.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "casio.com/uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "sidekicks.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tempusshop.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "izoneo.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "goldsmiths.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "tactree.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   },
   "maier.fr": {
    "ok": 1,
@@ -122,37 +190,10 @@
    "dudoso": 0,
    "jsonld": 1
   },
-  "watchbase": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "laguardajoiers": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "grandseiko": {
+  "watchia": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
-   "dudoso": 0
-  },
-  "joyeriapato": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "jurawatches.co.uk": {
-   "ok": 0,
-   "bloqueada": 1,
-   "sin_precio": 0,
    "dudoso": 0
   }
  },

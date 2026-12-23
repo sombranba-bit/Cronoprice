@@ -1,34 +1,82 @@
 {
- "at": "2026-12-23T02:43:26+01:00",
+ "at": "2026-12-23T09:36:50+01:00",
  "revisados": 70,
  "tiendas": {
-  "lepage": {
-   "ok": 25,
+  "relojdelujo": {
+   "ok": 5,
    "bloqueada": 0,
-   "sin_precio": 0,
+   "sin_precio": 11,
+   "dudoso": 0,
+   "texto": 5
+  },
+  "lepage": {
+   "ok": 21,
+   "bloqueada": 0,
+   "sin_precio": 1,
    "dudoso": 2,
+   "jsonld": 21,
    "ejemplos": [
     {
-     "reloj": "breitling-ab3112361l1s1",
-     "precio": 6400.0,
-     "referencia": 4092.44,
+     "reloj": "omega-131.30.41.21.99.001",
+     "precio": 10700.0,
+     "referencia": 6722.69,
      "metodo": "jsonld"
     },
     {
-     "reloj": "breitling-ab3113171l1a1",
-     "precio": 6000.0,
-     "referencia": 3697.48,
+     "reloj": "hamilton-h32675540",
+     "precio": 1145.0,
+     "referencia": 760.5,
      "metodo": "jsonld"
     }
-   ],
-   "jsonld": 25
+   ]
   },
-  "montredo": {
-   "ok": 5,
-   "bloqueada": 36,
+  "tagheuer.com": {
+   "ok": 0,
+   "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld-titulo": 5
+   "pausada": 1
+  },
+  "montredo": {
+   "ok": 35,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0,
+   "jsonld-titulo": 35
+  },
+  "tissotwatches.com": {
+   "ok": 3,
+   "bloqueada": 0,
+   "sin_precio": 2,
+   "dudoso": 0,
+   "jsonld": 3
+  },
+  "planetarelojes": {
+   "ok": 12,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld": 12
+  },
+  "idealo": {
+   "ok": 9,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "jsonld-titulo": 6,
+   "jsonld": 3
+  },
+  "bucherer.com": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "therefstop.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
   },
   "wristler": {
    "ok": 1,
@@ -37,120 +85,87 @@
    "dudoso": 0,
    "jsonld": 1
   },
-  "wristler_2024": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "tissot": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0
-  },
-  "boutiquedosrelogios": {
+  "maier.fr": {
    "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
    "jsonld": 1
   },
-  "douxjoaillier": {
+  "watchbase": {
    "ok": 0,
-   "bloqueada": 1,
-   "sin_precio": 0,
-   "dudoso": 0
-  },
-  "maier": {
-   "ok": 1,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 1
+   "pausada": 1
   },
-  "idealo": {
+  "laguardajoiers": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "grandseiko": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "joyeriapato": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 0,
+   "dudoso": 0,
+   "pausada": 1
+  },
+  "jurawatches.co.uk": {
+   "ok": 0,
+   "bloqueada": 0,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "distribuidor": {
    "ok": 3,
-   "bloqueada": 0,
-   "sin_precio": 1,
-   "dudoso": 0,
-   "jsonld-titulo": 3
-  },
-  "planetarelojes": {
-   "ok": 5,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 1,
-   "jsonld": 5,
+   "bloqueada": 1,
+   "sin_precio": 4,
+   "dudoso": 2,
    "ejemplos": [
     {
-     "reloj": "hamilton-h24411732",
-     "precio": 504.0,
-     "referencia": 995.0,
+     "reloj": "oris-aquis-date-01-733-7730-4135-07-8-24-05peb",
+     "precio": 2300.0,
+     "referencia": 1462.18,
+     "metodo": "jsonld"
+    },
+    {
+     "reloj": "mido-ocean-star-200-m026-430-11-051-00",
+     "precio": 1040.0,
+     "referencia": 680.67,
      "metodo": "jsonld"
     }
-   ]
+   ],
+   "jsonld": 3
   },
-  "relojdelujo": {
-   "ok": 2,
-   "bloqueada": 22,
-   "sin_precio": 33,
-   "dudoso": 0,
-   "texto": 2
-  },
-  "bucherer.com": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 2,
-   "dudoso": 0
-  },
-  "mrporter.com": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "mrporter": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "pausada": 1
-  },
-  "grand-seiko.com": {
+  "triathlonstore.fr": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 1,
    "dudoso": 0
   },
-  "perodri.es": {
-   "ok": 1,
+  "oficial": {
+   "ok": 0,
+   "bloqueada": 1,
+   "sin_precio": 1,
+   "dudoso": 0
+  },
+  "notebookcheck.net": {
+   "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,
    "dudoso": 0,
-   "jsonld": 1
+   "pausada": 1
   },
-  "oris.ch": {
-   "ok": 0,
-   "bloqueada": 0,
-   "sin_precio": 3,
-   "dudoso": 0
-  },
-  "wristler.eu": {
-   "ok": 1,
-   "bloqueada": 0,
-   "sin_precio": 0,
-   "dudoso": 0,
-   "jsonld": 1
-  },
-  "pisa1940.com": {
-   "ok": 0,
-   "bloqueada": 3,
-   "sin_precio": 0,
-   "dudoso": 0
-  },
-  "tagheuer.com": {
+  "quera": {
    "ok": 0,
    "bloqueada": 0,
    "sin_precio": 0,

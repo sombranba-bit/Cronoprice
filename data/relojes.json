@@ -11,7 +11,7 @@
   "caja_mm": 41.0,
   "calibre": "AP 4302",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:36+01:00",
+  "checked": "2026-12-28T21:41:03+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -61,7 +61,7 @@
   "caja_mm": 42.0,
   "calibre": "AP 4404",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:38+01:00",
+  "checked": "2026-12-28T21:41:07+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -110,7 +110,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:24+01:00",
+  "checked": "2026-12-28T21:41:51+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -134,7 +134,7 @@
   "prices": {
    "boutiquedosrelogios": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4350.0,
     "stock": false
@@ -161,7 +161,7 @@
   "caja_mm": 44,
   "calibre": "Breitling 17",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:31+01:00",
+  "checked": "2026-12-28T21:42:19+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -333,7 +333,7 @@
   "caja_mm": 42,
   "calibre": "Breitling 01",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:35+01:00",
+  "checked": "2026-12-28T21:42:23+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -502,6 +502,11 @@
     "d": "2026-12-27",
     "p": 9250.0,
     "s": "maier"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9250.0,
+    "s": "maier"
    }
   ],
   "id": "breitling-ab0118221b1p1",
@@ -513,7 +518,7 @@
   "prices": {
    "maier": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9250.0
    },
@@ -950,7 +955,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:56+01:00",
+  "checked": "2026-12-28T21:41:26+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1138,6 +1143,11 @@
     "d": "2026-12-27",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0137211b1p1",
@@ -1148,7 +1158,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9500.0
    }
@@ -1173,7 +1183,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:58+01:00",
+  "checked": "2026-12-28T21:41:28+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -1361,6 +1371,11 @@
     "d": "2026-12-27",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0137241l1p1",
@@ -1371,7 +1386,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9500.0
    }
@@ -1397,7 +1412,7 @@
   "caja_mm": 43.0,
   "calibre": "Breitling B01",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:58+01:00",
+  "checked": "2026-12-28T21:42:45+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -1706,6 +1721,16 @@
     "d": "2026-12-27",
     "p": 6386.55,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9850.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 6386.55,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab0138241c1a1",
@@ -1719,13 +1744,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9850.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 6386.55
    },
@@ -1759,7 +1784,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:40+01:00",
+  "checked": "2026-12-28T21:41:10+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -1942,6 +1967,11 @@
     "d": "2026-12-27",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0138241c1p1",
@@ -1952,7 +1982,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9500.0
    }
@@ -1977,7 +2007,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:52+01:00",
+  "checked": "2026-12-28T21:41:22+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -2165,6 +2195,11 @@
     "d": "2026-12-27",
     "p": 9500.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 9500.0,
+    "s": "lepage"
    }
   ],
   "id": "breitling-ab0138241k1p1",
@@ -2176,13 +2211,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9500.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 5924.37,
     "stock": false
@@ -2209,7 +2244,7 @@
   },
   "caja_mm": 43,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:50+01:00",
+  "checked": "2026-12-28T21:41:19+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -2232,7 +2267,7 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 9500.0,
     "stock": false
@@ -2258,7 +2293,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:54+01:00",
+  "checked": "2026-12-28T21:41:25+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -2441,6 +2476,11 @@
     "d": "2026-12-27",
     "p": 6361.34,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 6361.34,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab0139211b1p1",
@@ -2451,7 +2491,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 6361.34
    }
@@ -2477,7 +2517,7 @@
   "caja_mm": 42.0,
   "calibre": "Breitling B20",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:04+01:00",
+  "checked": "2026-12-28T21:41:34+01:00",
   "correa": "Caucho",
   "cristal": "Zafiro",
   "deals": [],
@@ -2649,6 +2689,11 @@
     "d": "2026-12-27",
     "p": 4059.0,
     "s": "wristler"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4059.0,
+    "s": "wristler"
    }
   ],
   "id": "breitling-ab2010121b1a1",
@@ -2666,7 +2711,7 @@
    },
    "wristler": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4059.0
    }
@@ -2693,7 +2738,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:08+01:00",
+  "checked": "2026-12-28T21:41:36+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -2896,6 +2941,11 @@
     "d": "2026-12-27",
     "p": 4285.71,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4285.71,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3110241b1a1",
@@ -2913,7 +2963,7 @@
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4285.71
    }
@@ -2939,7 +2989,7 @@
   },
   "caja_mm": 42,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:11+01:00",
+  "checked": "2026-12-28T21:41:38+01:00",
   "correa": "Piel",
   "deals": [],
   "descartadas": [],
@@ -3122,6 +3172,11 @@
     "d": "2026-12-27",
     "p": 4285.71,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4285.71,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3111161c1a1",
@@ -3132,7 +3187,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4285.71
    }
@@ -3158,7 +3213,7 @@
   },
   "caja_mm": 44,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:13+01:00",
+  "checked": "2026-12-28T21:41:41+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -3436,6 +3491,11 @@
     "d": "2026-12-27",
     "p": 4092.44,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4092.44,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3112361l1s1",
@@ -3453,7 +3513,7 @@
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4092.44
    }
@@ -3479,7 +3539,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:16+01:00",
+  "checked": "2026-12-28T21:41:43+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -3652,6 +3712,11 @@
     "d": "2026-12-27",
     "p": 3697.48,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 3697.48,
+    "s": "montredo"
    }
   ],
   "id": "breitling-ab3113171l1a1",
@@ -3662,7 +3727,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 3697.48
    }
@@ -4525,7 +4590,7 @@
   },
   "caja_mm": 33,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:58+01:00",
+  "checked": "2026-12-28T21:42:45+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4572,7 +4637,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:59+01:00",
+  "checked": "2026-12-28T21:42:45+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4621,7 +4686,7 @@
   },
   "caja_mm": 37,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:59+01:00",
+  "checked": "2026-12-28T21:42:46+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4678,7 +4743,7 @@
   },
   "caja_mm": 39.8,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:59+01:00",
+  "checked": "2026-12-28T21:42:46+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4737,7 +4802,7 @@
   "caja_mm": 35.1,
   "calibre": "Cartier 1847 MC",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:00+01:00",
+  "checked": "2026-12-28T21:42:46+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -4793,7 +4858,7 @@
   },
   "caja_mm": 33.7,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:00+01:00",
+  "checked": "2026-12-28T21:42:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -4851,7 +4916,7 @@
   },
   "caja_mm": 25.7,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:01+01:00",
+  "checked": "2026-12-28T21:42:47+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -5875,7 +5940,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:12+01:00",
+  "checked": "2026-12-28T21:40:45+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6148,6 +6213,11 @@
     "d": "2026-12-27",
     "p": 84.92,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 84.92,
+    "s": "idealo"
    }
   ],
   "id": "casio-ga-2100-1a4er",
@@ -6159,13 +6229,13 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 84.92
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 90.0,
     "stock": false
@@ -6192,7 +6262,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:13+01:00",
+  "checked": "2026-12-28T21:40:45+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6240,7 +6310,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:13+01:00",
+  "checked": "2026-12-28T21:40:46+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6287,7 +6357,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:14+01:00",
+  "checked": "2026-12-28T21:40:48+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6470,6 +6540,11 @@
     "d": "2026-12-27",
     "p": 121.91,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 121.91,
+    "s": "idealo"
    }
   ],
   "id": "casio-ga-2100bm-7a2",
@@ -6480,7 +6555,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 121.91
    }
@@ -6505,7 +6580,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:14+01:00",
+  "checked": "2026-12-28T21:40:48+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6554,7 +6629,7 @@
   },
   "caja_mm": 45.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:14+01:00",
+  "checked": "2026-12-28T21:40:48+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6601,7 +6676,7 @@
   },
   "caja_mm": 49,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:15+01:00",
+  "checked": "2026-12-28T21:40:48+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6649,7 +6724,7 @@
   },
   "caja_mm": 47,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:15+01:00",
+  "checked": "2026-12-28T21:40:48+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6697,7 +6772,7 @@
   },
   "caja_mm": 49,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:17+01:00",
+  "checked": "2026-12-28T21:40:51+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6720,7 +6795,7 @@
   "prices": {
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 131.12,
     "stock": false
@@ -6745,7 +6820,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:20+01:00",
+  "checked": "2026-12-28T21:40:53+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -6825,6 +6900,11 @@
     "d": "2026-12-27",
     "p": 289.0,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 289.0,
+    "s": "idealo"
    }
   ],
   "id": "casio-gbm-2100lxb-1a2er",
@@ -6835,7 +6915,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 289.0
    },
@@ -6867,7 +6947,7 @@
   },
   "caja_mm": 46,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:22+01:00",
+  "checked": "2026-12-28T21:40:55+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -7050,6 +7130,11 @@
     "d": "2026-12-27",
     "p": 274.55,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 274.55,
+    "s": "idealo"
    }
   ],
   "id": "casio-gbx-h5600-1er",
@@ -7060,7 +7145,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 274.55
    }
@@ -7084,7 +7169,7 @@
   },
   "caja_mm": 50,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:24+01:00",
+  "checked": "2026-12-28T21:40:55+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -7132,7 +7217,7 @@
   },
   "caja_mm": 53,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:38+01:00",
+  "checked": "2026-12-28T21:41:08+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -7315,6 +7400,11 @@
     "d": "2026-12-27",
     "p": 313.44,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 313.44,
+    "s": "idealo"
    }
   ],
   "id": "casio-gg-b100x-1aer",
@@ -7325,7 +7415,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 313.44
    }
@@ -7349,7 +7439,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:26+01:00",
+  "checked": "2026-12-28T21:40:58+01:00",
   "correa": "Metal",
   "deals": [],
   "descartadas": [],
@@ -7532,6 +7622,11 @@
     "d": "2026-12-27",
     "p": 143.64,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 143.64,
+    "s": "idealo"
    }
   ],
   "id": "casio-gm-s2110-1a7er",
@@ -7542,7 +7637,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 143.64
    }
@@ -7566,7 +7661,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:28+01:00",
+  "checked": "2026-12-28T21:41:00+01:00",
   "correa": "Metal",
   "deals": [],
   "descartadas": [],
@@ -7621,6 +7716,11 @@
     "d": "2026-12-27",
     "p": 189.0,
     "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 189.0,
+    "s": "idealo"
    }
   ],
   "id": "casio-gm-s2110ns-8aer",
@@ -7632,7 +7732,7 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 189.0
    },
@@ -7664,7 +7764,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:32+01:00",
+  "checked": "2026-12-28T21:41:03+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -7922,6 +8022,16 @@
     "d": "2026-12-27",
     "p": 107.1,
     "s": "planetarelojes"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 101.85,
+    "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 107.1,
+    "s": "planetarelojes"
    }
   ],
   "id": "casio-gma-s2100sk-7aer",
@@ -7933,13 +8043,13 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
-    "p": 102.9
+    "p": 101.85
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 107.1
    }
@@ -7964,7 +8074,7 @@
   },
   "caja_mm": 51,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:25+01:00",
+  "checked": "2026-12-28T21:40:56+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -8012,7 +8122,7 @@
   },
   "caja_mm": 49,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:36+01:00",
+  "checked": "2026-12-28T21:41:07+01:00",
   "correa": "Metal",
   "deals": [],
   "descartadas": [],
@@ -8176,6 +8286,11 @@
     "d": "2026-12-27",
     "p": 549.0,
     "s": "maier.fr"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 549.0,
+    "s": "maier.fr"
    }
   ],
   "id": "casio-gmw-b5000d-1cer",
@@ -8187,7 +8302,7 @@
   "prices": {
    "maier.fr": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 549.0
    }
@@ -8211,7 +8326,7 @@
   },
   "caja_mm": 56,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:36+01:00",
+  "checked": "2026-12-28T21:41:07+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -8284,7 +8399,7 @@
   },
   "caja_mm": 55,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:38+01:00",
+  "checked": "2026-12-28T21:41:08+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -8646,7 +8761,7 @@
   },
   "caja_mm": 47,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:38+01:00",
+  "checked": "2026-12-28T21:41:08+01:00",
   "correa": "Resina",
   "deals": [],
   "descartadas": [],
@@ -10563,7 +10678,7 @@
   "caja_mm": 41.0,
   "calibre": "Grand Seiko 9R65",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:05+01:00",
+  "checked": "2026-12-28T21:42:51+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -10825,6 +10940,16 @@
     "d": "2026-12-27",
     "p": 4789.92,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 7000.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4789.92,
+    "s": "montredo"
    }
   ],
   "id": "grand-seiko-sbga211",
@@ -10838,13 +10963,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 7000.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4789.92
    },
@@ -11489,7 +11614,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:08+01:00",
+  "checked": "2026-12-28T21:42:54+01:00",
   "correa": "",
   "deals": [],
   "descartadas": [],
@@ -11657,6 +11782,11 @@
     "d": "2026-12-27",
     "p": 10000.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 10000.0,
+    "s": "lepage"
    }
   ],
   "id": "grand-seiko-slgh005",
@@ -11674,7 +11804,7 @@
    },
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 10000.0
    },
@@ -11713,7 +11843,7 @@
   "caja_mm": 32.3,
   "calibre": "ETA F05.111",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:12+01:00",
+  "checked": "2026-12-28T21:42:59+01:00",
   "correa": "",
   "cristal": "Mineral",
   "deals": [],
@@ -11977,6 +12107,16 @@
     "d": "2026-12-27",
     "p": 651.26,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 995.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 651.26,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h24411732",
@@ -11990,13 +12130,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 995.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 651.26
    },
@@ -12606,7 +12746,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-10 ND",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:16+01:00",
+  "checked": "2026-12-28T21:43:02+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -12905,6 +13045,16 @@
     "d": "2026-12-27",
     "p": 823.53,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 1225.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 823.53,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h32675140",
@@ -12918,13 +13068,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 1225.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 823.53
    },
@@ -13260,7 +13410,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-31",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:20+01:00",
+  "checked": "2026-12-28T21:43:06+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -13399,6 +13549,11 @@
     "d": "2026-12-27",
     "p": 1647.06,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 1647.06,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h38416541",
@@ -13412,14 +13567,14 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 2445.0,
     "stock": false
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 1647.06
    },
@@ -13454,7 +13609,7 @@
   "caja_mm": 42.0,
   "calibre": "Hamilton H-40",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:24+01:00",
+  "checked": "2026-12-28T21:43:10+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -13748,6 +13903,16 @@
     "d": "2026-12-27",
     "p": 806.72,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 1145.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 806.72,
+    "s": "montredo"
    }
   ],
   "id": "hamilton-h64615135",
@@ -13761,13 +13926,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 1145.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 806.72
    },
@@ -13802,7 +13967,7 @@
   "caja_mm": 38.0,
   "calibre": "Hamilton H-50 ND",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:21:29+01:00",
+  "checked": "2026-12-28T21:43:16+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -14241,6 +14406,21 @@
     "d": "2026-12-27",
     "p": 625.0,
     "s": "relojdelujo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 625.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 408.4,
+    "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 625.0,
+    "s": "relojdelujo"
    }
   ],
   "id": "hamilton-h69439931",
@@ -14255,19 +14435,19 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 625.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 408.4
    },
    "relojdelujo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 625.0
    }
@@ -14296,7 +14476,7 @@
   "caja_mm": 38.0,
   "calibre": "Hamilton H-10 ND",
   "categoria": "clasico",
-  "checked": "2026-12-28T02:31:31+01:00",
+  "checked": "2026-12-28T21:43:21+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -14785,6 +14965,11 @@
     "d": "2026-12-28",
     "p": 995.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 672.27,
+    "s": "montredo"
    },
    {
     "d": "2026-12-28",
@@ -14817,7 +15002,7 @@
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-26",
+    "d": "2026-12-28",
     "gh": true,
     "p": 672.27
    },
@@ -14853,7 +15038,7 @@
   "caja_mm": 40.0,
   "calibre": "Hamilton H-10",
   "categoria": "clasico",
-  "checked": "2026-12-28T02:31:31+01:00",
+  "checked": "2026-12-28T21:43:21+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -15522,7 +15707,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 32111",
   "categoria": "clasico",
-  "checked": "2026-12-28T02:31:33+01:00",
+  "checked": "2026-12-28T21:43:25+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -15816,6 +16001,11 @@
     "d": "2026-12-28",
     "p": 5700.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 4218.49,
+    "s": "montredo"
    }
   ],
   "id": "iwc-iw328203",
@@ -15835,7 +16025,7 @@
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-26",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4218.49
    },
@@ -15870,7 +16060,7 @@
   "caja_mm": 40.0,
   "calibre": "IWC 32111",
   "categoria": "clasico",
-  "checked": "2026-12-28T02:31:35+01:00",
+  "checked": "2026-12-28T21:43:30+01:00",
   "correa": "",
   "cristal": "Zafiro",
   "deals": [],
@@ -16063,7 +16253,7 @@
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-26",
+    "d": "2026-12-28",
     "gh": true,
     "p": 4218.49,
     "stock": false
@@ -19736,7 +19926,7 @@
   "caja_mm": 36,
   "calibre": "Omega 8800",
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:18+01:00",
+  "checked": "2026-12-28T21:41:46+01:00",
   "correa": "Acero y oro (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -19905,6 +20095,11 @@
     "d": "2026-12-27",
     "p": 7950.0,
     "s": "wristler"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 7950.0,
+    "s": "wristler"
    }
   ],
   "id": "omega-131.20.36.20.02.001",
@@ -19916,7 +20111,7 @@
   "prices": {
    "wristler": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 7950.0
    }
@@ -19943,7 +20138,7 @@
   },
   "caja_mm": 39,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:37+01:00",
+  "checked": "2026-12-28T21:42:25+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -20111,6 +20306,11 @@
     "d": "2026-12-27",
     "p": 16067.23,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 16067.23,
+    "s": "montredo"
    }
   ],
   "id": "omega-131.25.39.20.52.001",
@@ -20121,7 +20321,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 16067.23
    }
@@ -20146,7 +20346,7 @@
   },
   "caja_mm": 41,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:38+01:00",
+  "checked": "2026-12-28T21:42:25+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -24950,7 +25150,7 @@
   },
   "caja_mm": 39.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:18:58+01:00",
+  "checked": "2026-12-28T21:40:33+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -25128,6 +25328,11 @@
     "d": "2026-12-27",
     "p": 490.0,
     "s": "planetarelojes"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 490.0,
+    "s": "planetarelojes"
    }
   ],
   "id": "seiko-hdb001k1",
@@ -25138,7 +25343,7 @@
   "prices": {
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 490.0
    }
@@ -25163,7 +25368,7 @@
   },
   "caja_mm": 39.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:00+01:00",
+  "checked": "2026-12-28T21:40:35+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -25185,7 +25390,7 @@
   "prices": {
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 490.0,
     "stock": false
@@ -30139,7 +30344,7 @@
   },
   "caja_mm": 40.8,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:09+01:00",
+  "checked": "2026-12-28T21:40:42+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -30296,6 +30501,11 @@
     "d": "2026-12-27",
     "p": 420.17,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 420.17,
+    "s": "montredo"
    }
   ],
   "id": "seiko-srpg05j1",
@@ -30307,13 +30517,13 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 420.17
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 550.0,
     "stock": false
@@ -31981,7 +32191,7 @@
   },
   "caja_mm": 36.4,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:18:56+01:00",
+  "checked": "2026-12-28T21:40:31+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -32158,6 +32368,11 @@
     "d": "2026-12-27",
     "p": 320.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 320.0,
+    "s": "lepage"
    }
   ],
   "id": "seiko-srpj81k1",
@@ -32169,13 +32384,13 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 320.0
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 350.0,
     "stock": false
@@ -32423,7 +32638,7 @@
   },
   "caja_mm": 39.5,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:48+01:00",
+  "checked": "2026-12-28T21:41:17+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -32771,6 +32986,16 @@
     "d": "2026-12-27",
     "p": 445.38,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 620.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 445.38,
+    "s": "montredo"
    }
   ],
   "id": "seiko-srpl71j1",
@@ -32795,19 +33020,19 @@
    },
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 620.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 445.38
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 650.0,
     "stock": false
@@ -32838,7 +33063,7 @@
   },
   "caja_mm": 42.5,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:19:05+01:00",
+  "checked": "2026-12-28T21:40:39+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -33356,6 +33581,21 @@
     "d": "2026-12-27",
     "p": 490.0,
     "s": "planetarelojes"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 427.28,
+    "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 450.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 490.0,
+    "s": "planetarelojes"
    }
   ],
   "id": "seiko-srpl83k1",
@@ -33368,19 +33608,19 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 427.28
    },
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 450.0
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 490.0
    }
@@ -37728,7 +37968,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:27+01:00",
+  "checked": "2026-12-28T21:41:53+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -37906,6 +38146,11 @@
     "d": "2026-12-27",
     "p": 386.55,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 386.55,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t120.217.11.061.00",
@@ -37916,7 +38161,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 386.55
    }
@@ -37941,7 +38186,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:22+01:00",
+  "checked": "2026-12-28T21:41:49+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -37970,6 +38215,11 @@
     "d": "2026-12-27",
     "p": 403.36,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 403.36,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t120.217.17.011.00",
@@ -37981,7 +38231,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 403.36
    },
@@ -38014,7 +38264,7 @@
   },
   "caja_mm": 38,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:40+01:00",
+  "checked": "2026-12-28T21:42:27+01:00",
   "correa": "Caucho",
   "deals": [],
   "descartadas": [],
@@ -38182,6 +38432,11 @@
     "d": "2026-12-27",
     "p": 403.36,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 403.36,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t120.217.37.041.00",
@@ -38192,7 +38447,7 @@
   "prices": {
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 403.36
    }
@@ -41712,7 +41967,7 @@
   },
   "caja_mm": 40,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:48+01:00",
+  "checked": "2026-12-28T21:42:35+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -42100,6 +42355,21 @@
     "d": "2026-12-27",
     "p": 537.82,
     "s": "montredo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 775.0,
+    "s": "idealo"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 775.0,
+    "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 537.82,
+    "s": "montredo"
    }
   ],
   "id": "tissot-t1374071104100",
@@ -42113,25 +42383,25 @@
   "prices": {
    "idealo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
-    "p": 680.0
+    "p": 775.0
    },
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 775.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 537.82
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 697.5,
     "stock": false
@@ -42160,7 +42430,7 @@
   },
   "caja_mm": 35,
   "categoria": "clasico",
-  "checked": "2026-12-27T22:20:54+01:00",
+  "checked": "2026-12-28T21:42:41+01:00",
   "correa": "Acero (brazalete)",
   "deals": [],
   "descartadas": [],
@@ -42433,6 +42703,11 @@
     "d": "2026-12-27",
     "p": 925.0,
     "s": "lepage"
+   },
+   {
+    "d": "2026-12-28",
+    "p": 925.0,
+    "s": "lepage"
    }
   ],
   "id": "tissot-t139.407.11.091.00",
@@ -42445,20 +42720,20 @@
   "prices": {
    "lepage": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 925.0
    },
    "montredo": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 630.25,
     "stock": false
    },
    "planetarelojes": {
     "auto": true,
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "gh": true,
     "p": 832.5,
     "stock": false

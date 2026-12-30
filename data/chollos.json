@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": 2136674,
+   "t": "Bulova Lunar Pilot Timascus / Edición limitada de 5500 piezas",
+   "p": 995.0,
+   "shop": "Amazon.de",
+   "url": "https://www.chollometro.com/share-deal/2136674",
+   "expired": false,
+   "seen": "2026-12-30"
+  },
+  {
+   "id": 2135546,
+   "t": "Reloj CITIZEN Tsuyosa NJ0159-86Z | Mov. AUTOMÁTICO | ZAFIRO | Caja 40mm",
+   "p": 195.69,
+   "shop": "timeshop24",
+   "url": "https://www.chollometro.com/share-deal/2135546",
+   "expired": false,
+   "seen": "2026-12-30"
+  },
+  {
    "id": 2133434,
    "t": "Reloj CITIZEN Tsuyosa NJ0151-88M Tiffany's Blue | Mov. AUTOMÁTICO | ZAFIRO | Caja 40mm",
    "p": 234.81,
@@ -698,25 +716,7 @@
    "url": "https://www.chollometro.com/share-deal/2074192",
    "expired": false,
    "seen": "2026-12-17"
-  },
-  {
-   "id": 2073320,
-   "t": "Reloj LORUS (by SEIKO) estilo military RL413BX9 | Mov. AUTOMÁTICO | 10ATM/100m | Caja 42mm",
-   "p": 69.95,
-   "shop": "Reloj.es",
-   "url": "https://www.chollometro.com/share-deal/2073320",
-   "expired": false,
-   "seen": "2026-11-20"
-  },
-  {
-   "id": 2072959,
-   "t": "Reloj Automático Citizen Promaster Diver 200m Super Titanium (Cristal de Zafiro, Antimagnético, Azul)",
-   "p": 449.95,
-   "shop": "Amazon",
-   "url": "https://www.chollometro.com/share-deal/2072959",
-   "expired": false,
-   "seen": "2026-12-16"
   }
  ],
- "updated": "2026-12-30T17:30:34+01:00"
+ "updated": "2026-12-30T23:27:04+01:00"
 }
